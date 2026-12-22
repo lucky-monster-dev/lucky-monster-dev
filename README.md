@@ -3,7 +3,7 @@
 <p align="center">Human × AI systems, tools, and experiments for a more capable future.</p>
 
 <p align="center">
-  <img src="./relayx-banner-people-robots.png" alt="Lucky Monster Dev — human and AI collaboration">
+  <img src="./relayx-banner-people-robots-with-text.png" alt="Lucky Monster Dev — human and AI collaboration">
 </p>
 
 <p align="center"><em>We build software and visual systems where people and AI work together.</em></p>
